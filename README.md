@@ -24,6 +24,8 @@ Em cada aba, selecione **Sim** ou **Não** em `F29` para exibir ou ocultar as gr
 
 ### Neutro isolado
 
+[![Aba Neutro isolado com tensões de fase e de linha e o deslocamento de 66,26 V entre N e O, indicado em roxo.](docs/imagens/neutro-isolado.png)](docs/imagens/neutro-isolado.png)
+
 O fasor $V_{ON}$ parte de **N** e termina em **O**. As tensões nos ramos da carga partem de **O**. O triângulo dourado representa as tensões de linha, que permanecem iguais às da fonte mesmo com o deslocamento de **O**.
 
 $$
@@ -33,6 +35,8 @@ $$
 Por exemplo, $V_{AO} = V_{AN} - V_{ON}$ e $V_{AB} = V_{AO} - V_{BO}$.
 
 ### Neutro solidamente aterrado
+
+[![Aba Neutro aterrado com as correntes de linha em dourado sobrepostas às correntes de fase e a corrente de neutro de 10,48 A em roxo.](docs/imagens/neutro-aterrado.png)](docs/imagens/neutro-aterrado.png)
 
 Na ligação em estrela, cada corrente de linha coincide em módulo e ângulo com a corrente do respectivo ramo. O contorno dourado destaca essa coincidência. A corrente de neutro, em roxo, tem sentido de referência de **O** para **N**.
 
